@@ -1,0 +1,5 @@
+dotenv
+azure-identity
+microsoft-teams-apps
+langchain_mistralai
+langchain_core

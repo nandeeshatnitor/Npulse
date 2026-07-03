@@ -1,0 +1,21 @@
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+
+# Mistral AI Integration
+langchain-mistralai
+
+# Data Validation
+pydantic
+
+# Environment Variables
+python-dotenv
+langchain_huggingface
+
+torch
+transformers
+torchaudio
+torchvision
+
+pip-system-certs
